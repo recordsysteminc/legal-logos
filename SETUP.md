@@ -33,7 +33,9 @@ npm trusted publishing (OIDC). There are no AI or LLM calls anywhere.
 Settings → Rules → Rulesets → New branch ruleset:
 
 - Name: `main`. Enforcement: Active. Target: the default branch.
-- Bypass list: empty.
+- Bypass list: **Organization admin**, mode "For pull requests only". GitHub
+  doesn't let you approve your own pull request, so this lets a maintainer
+  merge their own; direct pushes to main stay blocked for everyone.
 - Restrict deletions: on. Block force pushes: on.
 - Require a pull request before merging: on.
   - Required approvals: **1**.
@@ -54,6 +56,11 @@ Settings → Rules → Rulesets → New branch ruleset:
 ### Actions
 
 Settings → Actions → General:
+
+- The organization only runs Actions in repositories it lists (Organization
+  settings → Actions → General → selected repositories); `legal-logos` is on
+  that list. Allowed actions: GitHub-owned only (the workflows use
+  `actions/checkout`, `setup-node`, `upload-artifact`, `download-artifact`).
 
 - Fork pull request workflows from outside collaborators: "Require approval
   for first-time contributors" (the default). Approve a first-time brand's
