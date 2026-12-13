@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g clip-path="url(#quilia-icon-clip)">
+    <rect fill="#fff" height="256" rx="50" width="256"/>
+    <path d="M0 0h256v256H0z" fill="#D9D9D9"/>
+    <path clip-rule="evenodd" d="m128.001 0-.002 35.44V77l68.924-54.357L128.001 0Z" fill="#E37861" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M128.001 0H256l-59.077 22.643L128.001 0Z" fill="#F06F6D" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M196.923 22.643 256 66.007V0l-59.077 22.643Z" fill="#EA43A3" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m196.923 22.643 13.969 66.255L256 66.008l-59.077-43.364Z" fill="#E841A6" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M154.797 55.797 210.892 88.9l-13.969-66.256-42.126 33.154Z" fill="#D5568B" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M154.797 55.798 128 75v39.5l3 36.5 28.822-44.449 51.07-17.652-56.095-33.101Z" fill="#B64B9C" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m159.822 106.551 51.788 20.896-47.16 25.845L131.5 190.5V150l28.322-43.449Z" fill="#7B3DB7" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m210.892 88.898.718 38.549-51.788-20.896 51.07-17.653Z" fill="#A63DB3" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m256 66.008-44.39 61.439-.718-38.548L256 66.008Z" fill="#D73FA9" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m256 148.892-44.39-21.445L256 66.007v82.885Z" fill="#CE3EAB" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m131.028 190.912 76.487 1.594-43.065-39.213-33.422 37.619Z" fill="#393EBB" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m164.45 153.292 91.55-4.401-44.39-21.444-47.16 25.845Z" fill="#993DB4" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M207.516 192.506 256 148.891l-91.55 4.402 43.066 39.213Z" fill="#743DB7" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M207.516 192.506 256 212.628v-63.737l-48.484 43.615Z" fill="#843DB6" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M131.028 190.912V256l76.487-63.494-76.487-1.594Z" fill="#2A40BC" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M131.028 256 256 212.628l-48.485-20.122L131.028 256Z" fill="#4C3DBB" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M256 212.628V256H131.028L256 212.628Z" fill="#473DBB" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m128.001 0-58.32 25.99L128 35.44 128.001 0Z" fill="#DA8C4A" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M69.681 25.99 38.118 0h89.884l-58.32 25.99Z" fill="#E2A32F" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M100.579 62.101 69.681 25.99 128 35.441V76l3 74-30.421-87.899Z" fill="#CC874F" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M38.118 0 0 67.184V0h38.118Z" fill="#F4C10A" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M69.682 25.99 0 67.183 38.118 0l31.564 25.99Z" fill="#DCAC26" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M100.579 62.101 0 67.184 69.681 25.99l30.898 36.112Z" fill="#C29343" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M100.579 62.101 54.375 102.12 0 67.184l100.579-5.083Z" fill="#AD8D4D" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m94.375 124.759-40-22.64 46.203-40.018L119 115l12 35-36.625-25.241Z" fill="#8E6675" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M54.375 102.119.001 132.477V67.184l54.374 34.935Z" fill="#9E9D50" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m54.375 102.119-2.891 50.357L131 150l-36.5-25.5-40.125-22.381Z" fill="#536192" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m0 132.478 51.484 19.999 2.89-50.357L0 132.478Z" fill="#739667" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m51.484 152.476-2.41 53.972L131.5 150l-80.016 2.476Z" fill="#3871A8" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m0 132.478 49.073 73.971 2.411-53.972L0 132.478Z" fill="#519594" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M0 256V132.478l49.073 73.97L0 256Z" fill="#2DA3B1" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M49.073 206.448 131.5 191v-41.5l-82.427 56.948Z" fill="#1F62BE" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M49.073 206.448 68.339 256H0l49.073-49.552Z" fill="#04A0D2" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="m125.5 191-57.161 65-19.266-49.552L125.5 191Z" fill="#0F80CA" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M68.34 256h62.688v-65H125l-56.66 65Z" fill="#1179CA" fill-rule="evenodd"/>
+    <path clip-rule="evenodd" d="M128 8 90.142 36.921l16.597 26.986-17.478-18.03-7.57 76.869 34.083 48.549-35.28-36.399L76.5 175.43l47.224 53.45v30.874L132.279 271v-42.12l47.221-53.45-5.401-54.849-22.547 23.26 21.41-34.814-3.592-36.457-14.886 15.36 13.909-25.28-2.535-25.729L128 8Z" fill="#fff" fill-rule="evenodd"/>
+  </g>
+  <defs>
+    <clipPath id="quilia-icon-clip">
+      <rect fill="#fff" height="256" rx="50" width="256"/>
+    </clipPath>
+  </defs>
+</svg>

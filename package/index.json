@@ -1,0 +1,441 @@
+[
+  {
+    "key": "actionstep",
+    "name": "Actionstep",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.actionstep.com/",
+    "guidelines": null,
+    "hex": null,
+    "source": "https://www.actionstep.com/wp-content/uploads/2024/05/Actionstep-logo-dark.svg",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/actionstep.svg",
+      "logo": "logos/actionstep.svg"
+    }
+  },
+  {
+    "key": "attorneyshare",
+    "name": "AttorneyShare",
+    "aliases": [],
+    "category": "other",
+    "website": "https://attorneyshare.com/",
+    "guidelines": null,
+    "hex": "#7AF7CD",
+    "source": "https://attorneyshare.com/",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/attorneyshare.svg",
+      "logo": "logos/attorneyshare.svg"
+    }
+  },
+  {
+    "key": "casepacer",
+    "name": "CasePacer",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.casepacer.com/",
+    "guidelines": null,
+    "hex": "#1D1D1F",
+    "source": "https://casepacer.com/hubfs/Favicon.png",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/casepacer.svg",
+      "logo": "logos/casepacer.svg"
+    }
+  },
+  {
+    "key": "casepeer",
+    "name": "CasePeer",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.casepeer.com/",
+    "guidelines": "https://www.8am.com/newsroom/",
+    "hex": null,
+    "source": "https://www.casepeer.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/casepeer.svg",
+      "logo": "logos/casepeer.svg"
+    }
+  },
+  {
+    "key": "chirotouch",
+    "name": "ChiroTouch",
+    "aliases": [],
+    "category": "medical-records",
+    "website": "https://www.chirotouch.com/",
+    "guidelines": null,
+    "hex": "#3A7CCA",
+    "source": "https://www.chirotouch.com/",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/chirotouch.svg",
+      "logo": "logos/chirotouch.svg"
+    }
+  },
+  {
+    "key": "clarra",
+    "name": "Clarra",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.clarra.com/",
+    "guidelines": null,
+    "hex": "#1B5A7D",
+    "source": "https://clarra.com/wp-content/themes/clarrav2/assets/img/logo.svg",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/clarra.svg",
+      "logo": "logos/clarra.svg"
+    }
+  },
+  {
+    "key": "clio",
+    "name": "Clio",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.clio.com/",
+    "guidelines": "https://www.clio.com/about/brand-assets/clio-limited-brand-use-license/",
+    "hex": null,
+    "source": "https://www.clio.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/clio.svg",
+      "logo": "logos/clio.svg"
+    }
+  },
+  {
+    "key": "cloudlex",
+    "name": "CloudLex",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.cloudlex.com/",
+    "guidelines": null,
+    "hex": null,
+    "source": "https://www.cloudlex.com/wp-content/uploads/2023/05/Group-1.svg",
+    "status": "official",
+    "files": {
+      "icon": "icons/cloudlex.svg",
+      "logo": "logos/cloudlex.svg"
+    }
+  },
+  {
+    "key": "creorx",
+    "name": "CreoRx",
+    "aliases": [],
+    "category": "other",
+    "website": "https://www.creorx.com/",
+    "guidelines": null,
+    "hex": "#7095BE",
+    "source": "https://www.creorx.com/",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/creorx.svg",
+      "logo": "logos/creorx.svg"
+    }
+  },
+  {
+    "key": "dibcase",
+    "name": "Dibcase",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.dibcase.com/",
+    "guidelines": null,
+    "hex": "#1E40AF",
+    "source": "https://www.dibcase.com/favicon.svg",
+    "status": "official",
+    "files": {
+      "icon": "icons/dibcase.svg",
+      "logo": "logos/dibcase.svg"
+    }
+  },
+  {
+    "key": "docketwise",
+    "name": "Docketwise",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.docketwise.com/",
+    "guidelines": "https://www.8am.com/newsroom/",
+    "hex": null,
+    "source": "https://www.docketwise.com/",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/docketwise.svg",
+      "logo": "logos/docketwise.svg"
+    }
+  },
+  {
+    "key": "filevine",
+    "name": "Filevine",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.filevine.com/",
+    "guidelines": null,
+    "hex": "#161110",
+    "source": "https://www.filevine.com/media/images/brand/favicons/favicon.svg",
+    "status": "official",
+    "files": {
+      "icon": "icons/filevine.svg",
+      "logo": "logos/filevine.svg"
+    }
+  },
+  {
+    "key": "foundation-ai",
+    "name": "Foundation AI",
+    "aliases": [
+      "foundation_ai"
+    ],
+    "category": "file-storage",
+    "website": "https://foundationai.com/",
+    "guidelines": "https://foundationai.com/termsandconditions-FoundationAI.html",
+    "hex": "#0B223F",
+    "source": "https://foundationai.com/",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/foundation-ai.svg",
+      "logo": "logos/foundation-ai.svg"
+    }
+  },
+  {
+    "key": "jove",
+    "name": "Jove",
+    "aliases": [
+      "growpath"
+    ],
+    "category": "case-management",
+    "website": "https://www.jovelegal.com/",
+    "guidelines": null,
+    "hex": "#4696E9",
+    "source": "https://www.jovelegal.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/jove.svg",
+      "logo": "logos/jove.svg"
+    }
+  },
+  {
+    "key": "lawmatics",
+    "name": "Lawmatics",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.lawmatics.com/",
+    "guidelines": "https://www.lawmatics.com/terms-of-use",
+    "hex": null,
+    "source": "https://www.lawmatics.com/",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/lawmatics.svg",
+      "logo": "logos/lawmatics.svg"
+    }
+  },
+  {
+    "key": "legalyze",
+    "name": "Legalyze",
+    "aliases": [],
+    "category": "other",
+    "website": "https://legalyze.ai/",
+    "guidelines": null,
+    "hex": "#1155EA",
+    "source": "https://legalyze.ai/",
+    "status": "official",
+    "files": {
+      "icon": "icons/legalyze.svg",
+      "logo": "logos/legalyze.svg"
+    }
+  },
+  {
+    "key": "lexzur",
+    "name": "Lexzur",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.lexzur.com/",
+    "guidelines": null,
+    "hex": "#11569A",
+    "source": "https://www.lexzur.com/wp-content/uploads/2026/08/lexzur-dark-logo.svg",
+    "status": "official",
+    "files": {
+      "icon": null,
+      "logo": "logos/lexzur.svg"
+    }
+  },
+  {
+    "key": "litify",
+    "name": "Litify",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.litify.com/",
+    "guidelines": null,
+    "hex": null,
+    "source": "https://cdn.prod.website-files.com/69adc2a53c763eb9450db7ff/69adc2a53c763eb9450db854_LOGO.png",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/litify.svg",
+      "logo": "logos/litify.svg"
+    }
+  },
+  {
+    "key": "meruscase",
+    "name": "MerusCase",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.meruscase.com/",
+    "guidelines": "https://branding.meruscase.com/",
+    "hex": "#F17F24",
+    "source": "https://branding.meruscase.com/branding/images/logo-horizontal-lockup.svg",
+    "status": "official",
+    "files": {
+      "icon": "icons/meruscase.svg",
+      "logo": "logos/meruscase.svg"
+    }
+  },
+  {
+    "key": "modmed",
+    "name": "ModMed",
+    "aliases": [],
+    "category": "medical-records",
+    "website": "https://www.modmed.com/",
+    "guidelines": "https://www.modmed.com/terms-of-use/",
+    "hex": "#502D7F",
+    "source": "https://www.modmed.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/modmed.svg",
+      "logo": "logos/modmed.svg"
+    }
+  },
+  {
+    "key": "mycase",
+    "name": "MyCase",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.mycase.com/",
+    "guidelines": "https://www.8am.com/newsroom/",
+    "hex": "#6C73F8",
+    "source": "https://www.mycase.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/mycase.svg",
+      "logo": "logos/mycase.svg"
+    }
+  },
+  {
+    "key": "neos",
+    "name": "Neos",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.assemblysoftware.com/neos",
+    "guidelines": null,
+    "hex": "#3ACDEF",
+    "source": "https://www.assemblysoftware.com/neos",
+    "status": "redrawn",
+    "files": {
+      "icon": "icons/neos.svg",
+      "logo": "logos/neos.svg"
+    }
+  },
+  {
+    "key": "neostella",
+    "name": "Neostella",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.neostella.com/",
+    "guidelines": null,
+    "hex": null,
+    "source": "https://neostella.com/wp-content/uploads/2025/10/neostella-logo.svg",
+    "status": "official",
+    "files": {
+      "icon": "icons/neostella.svg",
+      "logo": "logos/neostella.svg"
+    }
+  },
+  {
+    "key": "practicepanther",
+    "name": "PracticePanther",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.practicepanther.com/",
+    "guidelines": "https://www.practicepanther.com/terms/",
+    "hex": "#0337CC",
+    "source": "https://www.practicepanther.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/practicepanther.svg",
+      "logo": "logos/practicepanther.svg"
+    }
+  },
+  {
+    "key": "primalaw",
+    "name": "PrimaLaw",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://prima.law/",
+    "guidelines": null,
+    "hex": "#294C72",
+    "source": "https://prima.law/",
+    "status": "official",
+    "files": {
+      "icon": "icons/primalaw.svg",
+      "logo": "logos/primalaw.svg"
+    }
+  },
+  {
+    "key": "quilia",
+    "name": "Quilia",
+    "aliases": [],
+    "category": "other",
+    "website": "https://www.quilia.com/",
+    "guidelines": "https://www.quilia.com/media-kit",
+    "hex": null,
+    "source": "https://www.quilia.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/quilia.svg",
+      "logo": "logos/quilia.svg"
+    }
+  },
+  {
+    "key": "runsensible",
+    "name": "RunSensible",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.runsensible.com/",
+    "guidelines": null,
+    "hex": "#F29430",
+    "source": "https://www.runsensible.com/wp-content/uploads/2021/09/RunSensible-logo.svg",
+    "status": "official",
+    "files": {
+      "icon": "icons/runsensible.svg",
+      "logo": "logos/runsensible.svg"
+    }
+  },
+  {
+    "key": "smartadvocate",
+    "name": "SmartAdvocate",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.smartadvocate.com/",
+    "guidelines": "https://www.smartadvocate.com/terms-of-service",
+    "hex": "#0F75BB",
+    "source": "https://www.smartadvocate.com/",
+    "status": "redrawn",
+    "files": {
+      "icon": null,
+      "logo": "logos/smartadvocate.svg"
+    }
+  },
+  {
+    "key": "smokeball",
+    "name": "Smokeball",
+    "aliases": [],
+    "category": "case-management",
+    "website": "https://www.smokeball.com/",
+    "guidelines": null,
+    "hex": "#FF5000",
+    "source": "https://www.smokeball.com/",
+    "status": "official",
+    "files": {
+      "icon": "icons/smokeball.svg",
+      "logo": "logos/smokeball.svg"
+    }
+  }
+]
