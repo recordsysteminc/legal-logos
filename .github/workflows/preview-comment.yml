@@ -1,0 +1,93 @@
+name: Preview comment
+
+# Posts the logo preview on a pull request, from the PNGs the Check run
+# rendered. Split from check.yml so a pull request from a fork never runs
+# with write access: this workflow runs main's code only, and treats the
+# artifact as untrusted data (scripts/preview-comment.ts checks every file).
+# The PNGs go to the `previews` branch so the comment can show them.
+
+on:
+  workflow_run:
+    workflows: [Check]
+    types: [completed]
+
+permissions: {}
+
+concurrency:
+  group: preview-comment
+  cancel-in-progress: false
+
+jobs:
+  comment:
+    if: github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: preview
+          path: artifact
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Match the artifact to its pull request
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          pr="$(head -c 20 artifact/pr.txt 2>/dev/null | tr -d '[:space:]' || true)"
+          if ! [[ "$pr" =~ ^[0-9]+$ ]]; then
+            echo "No preview artifact."
+            exit 0
+          fi
+          head="$(gh pr view "$pr" --repo "$GITHUB_REPOSITORY" --json headRefOid --jq .headRefOid)"
+          if [ "$head" != "$HEAD_SHA" ]; then
+            echo "Pull request #$pr has moved on from $HEAD_SHA; skipping."
+            exit 0
+          fi
+          echo "number=$pr" >> "$GITHUB_OUTPUT"
+      - name: Publish the images to the previews branch
+        if: steps.pr.outputs.number
+        env:
+          PR: ${{ steps.pr.outputs.number }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code origin refs/heads/previews > /dev/null; then
+            git fetch --depth 1 origin previews
+            git worktree add previews-wt FETCH_HEAD
+          else
+            git worktree add --orphan -b previews previews-wt
+          fi
+          dir="previews-wt/pr-$PR/$HEAD_SHA"
+          mkdir -p "$dir"
+          node scripts/preview-comment.ts artifact --list | while read -r file; do
+            cp "artifact/$file" "$dir/$file"
+          done
+          cd previews-wt
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Preview for #$PR at $HEAD_SHA"
+          git push origin HEAD:refs/heads/previews
+      - name: Comment
+        if: steps.pr.outputs.number
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ steps.pr.outputs.number }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          base="https://github.com/$GITHUB_REPOSITORY/raw/previews/pr-$PR/$HEAD_SHA"
+          node scripts/preview-comment.ts artifact "$base" > comment.md
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file comment.md --edit-last --create-if-none

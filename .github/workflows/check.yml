@@ -1,0 +1,68 @@
+name: Check
+
+# Every pull request: the SVG safety and color rules, the metadata schema,
+# the tests, and a deterministic build. Warnings (a source file off the
+# brand's own domain) show on the PR but don't fail it. The preview job
+# renders the changed marks; preview-comment.yml posts them.
+#
+# Runs the pull request's code, so it only ever gets a read-only token.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: SVG safety, colors, metadata, README, deterministic build
+        run: node scripts/check.ts
+      - run: npm test
+      - run: npm run typecheck
+      - name: Build the package
+        run: node scripts/build.ts
+
+  preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Render the changed marks
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: node scripts/preview.ts "origin/$BASE_REF" preview
+      - name: Note which pull request this is
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: echo "$PR" > preview/pr.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: preview/
+          retention-days: 7

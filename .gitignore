@@ -1,0 +1,5 @@
+node_modules/
+# Built by scripts/build.ts and scripts/release.ts; committed only on release tags.
+package/
+release-notes.md
+preview/

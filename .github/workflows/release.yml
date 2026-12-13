@@ -1,0 +1,66 @@
+name: Release
+
+# On every push to main: build the package, and when anything a user gets
+# changed, release it. The next CalVer version (YYYY.M.MICRO) and a
+# CHANGELOG entry (added, changed, removed brands) go into package/, which
+# is committed on the release tag v<version> (and the moving tag `latest`),
+# never on main. Then npm publish, by npm trusted publishing: no token, no
+# secret; provenance is automatic. A push that changes no brand releases
+# nothing.
+#
+# Off until the repository variable PUBLISH_ENABLED is 'true' (SETUP.md).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: vars.PUBLISH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: npm 11.5 or later (trusted publishing)
+        run: npm install -g npm@latest && npm --version
+      - run: npm ci
+      - run: node scripts/check.ts
+      - id: release
+        run: node scripts/release.ts
+      - name: Commit package/ on the release tag
+        if: steps.release.outputs.changed == 'true'
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash scripts/tag-release.sh "$VERSION"
+      - name: Publish to npm
+        if: steps.release.outputs.changed == 'true'
+        run: npm publish ./package --access public
+      - name: Push the tags and the GitHub release
+        if: steps.release.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          git push origin "refs/tags/v$VERSION"
+          git push --force origin refs/tags/latest
+          gh release create "v$VERSION" --title "$VERSION" --notes-file release-notes.md --verify-tag

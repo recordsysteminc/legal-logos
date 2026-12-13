@@ -1,0 +1,37 @@
+name: Takedown request
+description: Ask us to remove or change a logo you own.
+title: 'Takedown: '
+labels: [takedown]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        We remove a logo on request, no questions asked. You can also email
+        support@quilia.com.
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+      description: The brand's name or key, as listed in the README.
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Remove the logo
+        - Replace it with the official artwork
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: guidelines
+    attributes:
+      label: Brand guidelines
+      description: A link to your brand or trademark guidelines, if you have one.
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Anything else we should know.
