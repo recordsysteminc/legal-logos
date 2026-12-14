@@ -1,5 +1,6 @@
 {
   "name": "MerusCase",
+  "description": "Cloud-based legal practice management software that attorneys use to manage cases, calendars and billing.",
   "aliases": [],
   "category": "case-management",
   "website": "https://www.meruscase.com/",

@@ -1,5 +1,6 @@
 {
   "name": "Neos",
+  "description": "Cloud-based case management software for personal injury law firms, from intake through settlement.",
   "aliases": [],
   "category": "case-management",
   "website": "https://www.assemblysoftware.com/neos",

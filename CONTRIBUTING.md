@@ -15,6 +15,7 @@ reviews and merges. The new version reaches npm on its own after the merge.
    ```json
    {
      "name": "Acme Case",
+     "description": "Case management software for personal injury and mass tort law firms.",
      "aliases": [],
      "category": "case-management",
      "website": "https://www.acmecase.com/",
@@ -27,6 +28,11 @@ reviews and merges. The new version reaches npm on its own after the merge.
 
    - `<key>` is the file name: lowercase letters and digits, words joined by
      `-` or `_` (`acme`, `acme-case`).
+   - `description`: one sentence, 60 to 160 characters, ending with a
+     period: what the product is and who uses it. Facts from your own
+     website only: no superlatives ("leading", "best", "#1"), prices or
+     customer counts. Don't start with the brand name; the name is shown
+     next to it.
    - `category`: `case-management`, `phone-texting`, `e-signature`,
      `medical-records`, `funding`, `scheduling`, `file-storage`,
      `automation`, `rideshare` or `other`.

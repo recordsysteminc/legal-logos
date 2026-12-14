@@ -26,6 +26,7 @@ function repo(brands: Record<string, { json?: object; icon?: string; logo?: stri
 
 const META = {
   name: 'Acme Case',
+  description: 'Case management software for personal injury and mass tort law firms.',
   aliases: ['acme_case'],
   category: 'case-management',
   website: 'https://www.acmecase.example.com/',
@@ -132,7 +133,12 @@ describe('metadata', () => {
     ['an unknown status', { ...META, status: 'simplified' }, /status/],
     ['a lowercase hex', { ...META, hex: '#1a2b3c' }, /hex: use #RRGGBB/],
     ['an extra field', { ...META, logoUrl: 'https://x' }, /logoUrl|Unrecognized/],
-    ['guidelines left out', (({ guidelines: _g, ...rest }) => rest)(META), /guidelines/]
+    ['guidelines left out', (({ guidelines: _g, ...rest }) => rest)(META), /guidelines/],
+    ['a missing description', (({ description: _d, ...rest }) => rest)(META), /description/],
+    ['a description that is too short', { ...META, description: 'Case software.' }, /description: use 60 to 160 characters/],
+    ['a description that is too long', { ...META, description: `${'Case management software for law firms, '.repeat(4)}and more.` }, /description: use 60 to 160 characters/],
+    ['a description with no period', { ...META, description: 'Case management software for personal injury and mass tort law firms' }, /description: end the sentence with a period/],
+    ['a description on two lines', { ...META, description: 'Case management software for personal injury\nand mass tort law firms.' }, /description: keep it on one line/]
   ]
   for (const [name, json, pattern] of failing) {
     it(`fails on ${name}`, () => {
@@ -179,7 +185,7 @@ describe('the build', () => {
 
   it('fills the README logo table with the guidelines link', () => {
     const readme = buildPackage(dir, brands, '2026.12.0').get('README.md') ?? ''
-    assert.match(readme, /\| <img src="icons\/acme\.svg"[^|]*\| <img src="logos\/acme\.svg"[^|]*\| Acme Case \| `acme` \| Case management \| No public guidelines found; \[contact Acme Case\]\(https:\/\/www\.acmecase\.example\.com\/\) \|/)
+    assert.match(readme, /\| <img src="icons\/acme\.svg"[^|]*\| <img src="logos\/acme\.svg"[^|]*\| Acme Case \| Case management software for personal injury and mass tort law firms\. \| `acme` \| Case management \| No public guidelines found; \[contact Acme Case\]\(https:\/\/www\.acmecase\.example\.com\/\) \|/)
     assert.doesNotMatch(readme, /This table is filled/)
   })
 

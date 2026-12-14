@@ -1,5 +1,6 @@
 {
   "name": "SmartAdvocate",
+  "description": "Case management software for law firms, with document organization, communication and automation tools.",
   "aliases": [],
   "category": "case-management",
   "website": "https://www.smartadvocate.com/",

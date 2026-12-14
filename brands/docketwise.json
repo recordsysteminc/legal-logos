@@ -1,5 +1,6 @@
 {
   "name": "Docketwise",
+  "description": "Immigration law software for case management, immigration forms and client collaboration.",
   "aliases": [],
   "category": "case-management",
   "website": "https://www.docketwise.com/",

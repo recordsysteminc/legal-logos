@@ -1,5 +1,6 @@
 {
   "name": "PrimaLaw",
+  "description": "Case management and forms software for immigration lawyers and paralegals, including USCIS and EOIR forms.",
   "aliases": [],
   "category": "case-management",
   "website": "https://prima.law/",

@@ -11,6 +11,7 @@ Put the same link in brands/<key>.json as "source". -->
 ## Checklist
 
 - [ ] The SVG is the brand's current official artwork (or a faithful redraw: `"status": "redrawn"`).
+- [ ] `brands/<key>.json` has a `description`: one factual sentence (60 to 160 characters, ending with a period) on what the product is and who uses it, taken from the brand's own website.
 - [ ] `brands/<key>.json` has the official `source`, and `guidelines` (a link, or `null` if the brand has none).
 - [ ] If I work for this brand: I'm submitting it on the brand's behalf.
 
