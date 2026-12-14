@@ -33,6 +33,14 @@ export const BrandFile = z
   .object({
     /** How the brand writes its own name. */
     name: z.string().trim().min(1),
+    /** One sentence: what the product is and who uses it. */
+    description: z
+      .string()
+      .trim()
+      .min(60, 'description: use 60 to 160 characters')
+      .max(160, 'description: use 60 to 160 characters')
+      .regex(/^[^\r\n]*$/, 'description: keep it on one line')
+      .regex(/\.$/, 'description: end the sentence with a period'),
     /** Other keys that resolve to this brand. */
     aliases: z.array(z.string().regex(KEY, 'aliases use the key format')),
     category: z.enum(Object.keys(CATEGORIES) as [Category, ...Category[]]),

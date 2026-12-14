@@ -1,5 +1,6 @@
 {
   "name": "ModMed",
+  "description": "EHR, practice management and revenue cycle software built for medical specialty practices.",
   "aliases": [],
   "category": "medical-records",
   "website": "https://www.modmed.com/",

@@ -1,5 +1,6 @@
 {
   "name": "MyCase",
+  "description": "Legal practice management software for law firms, covering cases, clients, billing and payments.",
   "aliases": [],
   "category": "case-management",
   "website": "https://www.mycase.com/",

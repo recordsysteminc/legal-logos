@@ -1,5 +1,6 @@
 {
   "name": "Quilia",
+  "description": "Client portal for law firms that texts each client about their own case and takes their replies by text.",
   "aliases": [],
   "category": "other",
   "website": "https://www.quilia.com/",

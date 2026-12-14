@@ -2,9 +2,9 @@
 
 Logos of the software legal teams use: case management, phone and texting,
 medical records, e-signature and more. Each brand comes as an SVG file, an SVG
-string and a React component, with its name, category, website, color and a
-link to its owner's brand guidelines. Free and open source, from
-[Quilia](https://www.quilia.com/resources/legal-logos/).
+string and a React component, with its name, a one-line description, category,
+website, color and a link to its owner's brand guidelines. Free and open
+source, from [Quilia](https://www.quilia.com/resources/legal-logos/).
 
 ## Install
 

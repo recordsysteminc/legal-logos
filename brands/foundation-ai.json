@@ -1,5 +1,6 @@
 {
   "name": "Foundation AI",
+  "description": "Document operations software that captures, organizes and routes the documents law firms receive.",
   "aliases": [
     "foundation_ai"
   ],

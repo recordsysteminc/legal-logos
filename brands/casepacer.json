@@ -1,5 +1,6 @@
 {
   "name": "CasePacer",
+  "description": "Case management software for plaintiff law firms handling personal injury and mass tort cases.",
   "aliases": [],
   "category": "case-management",
   "website": "https://www.casepacer.com/",

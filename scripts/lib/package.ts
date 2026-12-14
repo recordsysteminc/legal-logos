@@ -54,7 +54,7 @@ export function fillReadme(readme: string, index: IndexEntry[]): string {
   return `${readme.slice(0, start + LOGOS_START.length)}\n${logoTable(index)}\n${readme.slice(end)}`
 }
 
-/** One row per brand: marks, name, key, category, guidelines and source. */
+/** One row per brand: marks, name, description, key, category, guidelines and source. */
 export function logoTable(index: IndexEntry[]): string {
   const rows = index.map((e) => {
     const cell = (path: string | null) =>
@@ -62,13 +62,13 @@ export function logoTable(index: IndexEntry[]): string {
     const rules = e.guidelines
       ? `[Brand guidelines](${e.guidelines})`
       : `No public guidelines found; [contact ${e.name}](${e.website})`
-    return `| ${cell(e.files.icon)} | ${cell(e.files.logo)} | ${e.name} | \`${e.key}\` | ${CATEGORIES[e.category]} | ${rules} | [${e.status}](${e.source}) |`
+    return `| ${cell(e.files.icon)} | ${cell(e.files.logo)} | ${e.name} | ${e.description} | \`${e.key}\` | ${CATEGORIES[e.category]} | ${rules} | [${e.status}](${e.source}) |`
   })
   return [
     `${index.length} brands.`,
     '',
-    '| Icon | Logo | Name | Key | Category | Guidelines | Artwork |',
-    '| --- | --- | --- | --- | --- | --- | --- |',
+    '| Icon | Logo | Name | Description | Key | Category | Guidelines | Artwork |',
+    '| --- | --- | --- | --- | --- | --- | --- | --- |',
     ...rows
   ].join('\n')
 }
@@ -250,6 +250,8 @@ export type Brand = {
   key: string
   /** How the brand writes its own name. */
   name: string
+  /** One sentence: what the product is and who uses it. */
+  description: string
   /** Other keys that resolve to this brand with \`get\`. */
   aliases: readonly string[]
   category: Category

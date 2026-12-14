@@ -1,5 +1,6 @@
 {
   "name": "PracticePanther",
+  "description": "Legal practice management software for law firms, with workflow automation, billing and time tracking.",
   "aliases": [],
   "category": "case-management",
   "website": "https://www.practicepanther.com/",
