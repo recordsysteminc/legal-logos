@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="225 287 358 358">
+  <mask height="400" id="dibcase-icon-cut" maskUnits="userSpaceOnUse" width="400" x="225" y="287">
+    <rect fill="#fff" height="400" width="400" x="225" y="287"/>
+    <g fill="#000" stroke="#000" stroke-miterlimit="10">
+      <rect height="35.97" rx="10.66" ry="10.66" stroke-width="31.58" transform="translate(95.98 -55.51) rotate(9.77)" width="138.54" x="303.33" y="515.58"/>
+      <rect height="65.02" stroke-width="31.58" transform="translate(83.46 -58.54) rotate(9.77)" width="102.72" x="332.7" y="426.32"/>
+      <rect height="3.48" stroke-width="28.19" transform="translate(89.23 -76.02) rotate(9.77)" width="144.52" x="416.94" y="482.05"/>
+      <rect height="35.97" rx="10.66" ry="10.66" stroke-width="31.58" transform="translate(73.29 -61.44) rotate(9.77)" width="138.54" x="326.7" y="379.88"/>
+    </g>
+  </mask>
+  <path d="M258.29,305.41h-25.12v321.92h186.18c95.22,0,155.39-68.29,155.39-160.96s-59.69-160.96-155.39-160.96h-54.96" class="dark:fill-white" fill="#1E40AF" mask="url(#dibcase-icon-cut)"/>
+</svg>
